@@ -1,0 +1,292 @@
+
+*{
+  margin: 0px;
+  padding: 0px;
+}
+body{
+    background: linear-gradient(90deg,rgb(51, 62, 108) 0%, rgb(20 14, 34) 0%, rgb(35, 52, 118) 100%, rgba(3, 7, 8, 0.958) 100%);
+   
+    /* background-color: #FFF8E1;
+     */
+}
+.about-tab{
+    animation-duration: 3s;
+
+
+  animation: about-animation 3s;
+  
+   animation-iteration-count: 1; 
+
+}
+
+
+@keyframes about-animation {
+  0% {
+    transform: scaleY(2);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+header{
+     text-align: center;
+     text-decoration: none;
+      align-content: center;
+   
+      display: flex;
+     justify-content: center;
+     margin-top: 5%;
+     color: rgb(242, 139, 4);
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     font-weight: bolder;
+     font-size: 28px;
+   }
+@media (max-width: 380px) {
+  header {
+     display:flex;;
+        padding: 0;
+    color: black;
+    position: absolute;
+  }
+}
+
+ @media (max-width: 380px) {
+  .name{
+    width: 30%;
+    padding: 0px;
+    color: rgb(11, 220, 223);
+    position: relative;
+    font-size: 11px;
+    margin-left: -2px;
+    
+
+  }
+}
+    
+
+    
+
+a{
+
+     color: aqua;
+     text-decoration: none;
+     padding-left: 40px;
+     -webkit-text-stroke-width: 20px solid rgb(183, 16, 16);
+  }
+
+
+
+  
+   .name{
+    width: 20%;
+ 
+    
+    animation-name: name;
+    animation-duration: 5s;
+    animation: name 5s forwards;
+
+ }
+
+ .nav{
+  min-width: 400px;
+    /* width: 60%; */
+   margin-left: 30%;
+   
+    display: flex;
+    justify-content: space-evenly;
+ 
+
+  }
+
+   @media (max-width: 381px) {
+  .nav{
+    width: 70%;
+    /* min-width: 400px; */
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    color: black;
+     position:relative; 
+    font-size: 12px;
+    margin-left: -100px;
+ 
+
+  }
+}
+  
+@media (max-width: 410px) {
+   .nav{
+    width: 70%;
+    /* min-width: 400px; */
+    display: flex;
+    justify-content: space-evenly;
+    /* margin-top: 50px; */
+    color: black;
+     position:relative; 
+    font-size: 12px;
+    /* margin-left: -100px; */
+
+
+  }
+}
+  
+
+/* .in{
+    margin-top: 35px;
+    margin-left: 10%;
+    width: 50%;
+    font-size: 30px;
+    font-style: normal;
+   font-family: "Bebas Neue", sans-serif;
+    justify-content: center;
+    line-height: 45px;
+    color:#c9c8c8;
+  color: #FFF8E1; 
+} */
+
+section{
+    height: 100%;
+    border: 1px solid whitesmoke;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 5%;
+    line-height: 40px;
+    width: 85%;
+    color: rgb(226, 225, 222);
+    box-shadow: 2px 2px 5px rgb(132, 121, 121);
+    margin-left: 20px;
+   
+}
+
+  @media (max-width: 380px) {
+  section{
+    
+    margin-left: 12px;
+    text-align: justify;
+    margin-top: 100px;
+    
+    
+
+
+  }
+}
+
+
+.education{
+height: 80%;
+margin-top: 50px;
+
+
+   
+}
+
+table, th, td {
+  border: 1px solid rgb(252, 244, 244);
+}
+tr,th,td{
+  padding: 20px;
+}
+
+  @media (max-width: 380px) {
+  .education-info {
+    width: 70%;
+    padding:2px;
+    margin-left: 0px;
+    font-size: 15px;
+  
+    
+
+  }
+}
+
+
+
+
+.Skills{
+    height: 100%;
+    margin-top: 50px;
+    
+ 
+}
+.sbox{
+    
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    row-gap: 35px;
+    font-size: 22px;
+    column-gap: 40px;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+}
+  @media (max-width: 380px) {
+  .sbox {
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    row-gap: 35px;
+    width: 100%;
+    /* position: absolute; */
+    top: 0;
+    left: 0;
+  }
+}
+
+@media (max-width: 412px) {
+  .sbox {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    row-gap: 35px;
+    width: 100%;
+    /* position: absolute; */
+    top: 0;
+    left: 0;
+  }
+}
+
+
+.l_box{
+    height: 340px;
+    width: 300px; 
+   
+    border-radius: 40px;
+    border:2px solid rgb(83, 187, 252);
+    box-shadow: 1px 1px 10px  rgb(224, 85, 240),-1px -1px 15px  rgb(224, 85, 240);
+
+}
+
+
+.l_box_image{
+    height: 150px;
+    width: 220px;
+    padding: 5px;
+ 
+}
+
+.P_text{
+  font-size: 25px;
+  color: rgb(241, 155, 102);
+  align-items: center;
+  text-align: center;
+  font-weight: bold;
+}
+
+.check_project_button{
+    margin-top: 50px;
+    color: wheat;
+  height: 50px;
+   
+    padding: 10px;
+    border-radius: 40px;
+    border: 2px solid rgb(249, 244, 244);
+    background-color: rgba(253, 253, 253, 0.099);
+  
+}
+
+#show_PBtn{
+   padding: 20px;
+   font-size: 25px;
+   color: rgb(247, 113, 4);
+
+}

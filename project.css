@@ -1,0 +1,166 @@
+body{
+     background: linear-gradient(90deg,rgb(51, 62, 108) 0%, rgb(20 14, 34) 0%, rgb(35, 52, 118) 100%, rgba(3, 7, 8, 0.958) 100%);
+   
+     
+}
+
+
+.project-tab{
+    animation-duration: 3s;
+
+
+  animation: project-animation 3s;
+  
+   animation-iteration-count: 1; 
+
+}
+
+
+@keyframes project-animation {
+  0% {
+    transform: scaleY(2);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+header{
+     text-align: center;
+     text-decoration: none;
+      align-content: center;
+   
+      display: flex;
+     justify-content: center;
+     margin-top: 5%;
+     color: rgb(242, 139, 4);
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     font-weight: bolder;
+     font-size: 28px;
+   }
+
+
+
+
+a{
+
+     color: aqua;
+     text-decoration: none;
+     padding-left: 40px;
+     -webkit-text-stroke-width: 20px solid rgb(183, 16, 16);
+  }
+   .name{
+    width: 30%;
+ 
+    
+    animation-name: name;
+    animation-duration: 5s;
+    animation: name 5s forwards;
+
+ }
+
+ .nav{
+    width: 70%;
+   margin-left: 30%;
+   
+    display: flex;
+    justify-content: space-evenly;
+ 
+}
+
+section{
+    height: 100%;
+    border: 1px solid rgb(245, 245, 245);
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 15px;
+    margin-top: 76px;
+    line-height: 40px;
+    width: 95%;
+    color: rgb(226, 225, 222);
+    box-shadow: 2px 2px 5px rgb(132, 121, 121);
+    margin-left: 15px;
+
+}
+
+
+.Projects{
+    height: 100%;
+}
+ .project_container{
+   
+   
+    /* border-radius: 10px;
+    font-size: 15px;
+    width: 100%;
+   height: 100%; */
+   padding: 20px;
+    
+  
+   
+   
+   
+} 
+
+.project_box{
+   height: 100%;
+   width: 100%;
+   border: 3px solid rgba(202, 207, 115, 0.845);
+   margin-left: -5px;
+   margin-top: 30px;
+   border-radius: 30px;
+   animation: project-box 17s;
+   animation-duration: 5s; 
+   
+}
+
+@keyframes project-box {
+    0%{
+        transform: scale(0);
+    }
+    
+   100% {
+    transform: scale(1);
+
+    }
+    
+}
+
+/* li{
+    margin-left: 50px;
+} */
+
+
+.project_image{
+    height: 300px;
+    width: 35%;
+    border-radius: 50px;
+    padding: 40px;
+}
+
+.Project_info{
+    width: 50%;
+    margin-left: 100px;
+    align-items: center;
+    text-align: justify;
+}
+#cp{
+    height:300px ;
+    padding-left:0px ;
+    padding-right: 20px;
+    width: 35%;
+    
+}
+
+ .view_btn{
+    background-color: white;
+    color: black;
+    font-size: 15px;
+    align-items: center;
+    margin-left: 200px;
+    height: 30px;
+    width: 100px;
+  
+
+} 
+
